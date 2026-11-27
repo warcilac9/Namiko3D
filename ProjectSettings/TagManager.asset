@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - Checkpoint
+  - Sand
+  - Wood
+  - Concrete
   layers:
   - Default
   - TransparentFX

@@ -9952,6 +9952,7 @@ GameObject:
   - component: {fileID: 1415402770109865014}
   - component: {fileID: 45084858429885335}
   - component: {fileID: 3229040961012400934}
+  - component: {fileID: 3358704084860694850}
   m_Layer: 0
   m_Name: NamikoSpirte
   m_TagString: Untagged
@@ -10058,6 +10059,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3358704084860694850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5770739945595466313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cb3c0e74cfcb6a4ba22e439566c9bce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &8043028128659256610
 GameObject:
   m_ObjectHideFlags: 0
@@ -10076,6 +10089,7 @@ GameObject:
   - component: {fileID: 5415114871654351043}
   - component: {fileID: 181502964995408180}
   - component: {fileID: 4727611585884635264}
+  - component: {fileID: 5658096221530164616}
   m_Layer: 0
   m_Name: PlayerNamiko
   m_TagString: Untagged
@@ -10157,6 +10171,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpriteToCamera
   mainCamera: {fileID: 0}
   isBullet: 0
+  directionCount: 8
+  hysteresisDegrees: 6
+  turnSpeed: 360
 --- !u!114 &7598503623062253141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10177,12 +10194,15 @@ MonoBehaviour:
   maxAmmo: 3
   currentAmmo: 0
   reloadTimeout: 0
+  curretAmmoF: 0
+  maxAmmof: 0
   punchHitbox: {fileID: 0}
   kickHitbox: {fileID: 0}
   punchActiveTime: 0.06
   kickActiveTime: 0.06
   poolManager: {fileID: 0}
   originTransform: {fileID: 4946894114030574109}
+  BulletFill: {fileID: 0}
   inputHandler: {fileID: 0}
 --- !u!114 &741176515232122739
 MonoBehaviour:
@@ -10219,10 +10239,13 @@ MonoBehaviour:
   isTransforming: 0
   isTransformed: 0
   transformDuration: 6
+  transformDurationTimer: 0
   transformCooldown: 3
+  transformCooldownTimer: 8
   initialTransformDelay: 3
   detransformAnimationDelay: 1
   magicalGirlNamiko: {fileID: 9100000, guid: 686fbb4d91c8f28428d5a12877b23344, type: 2}
+  MagicBar: {fileID: 0}
   animator: {fileID: 3229040961012400934}
   animatorNamiko: {fileID: 0}
 --- !u!114 &5415114871654351043
@@ -10323,6 +10346,103 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: -0.16, z: 0}
+--- !u!82 &5658096221530164616
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8043028128659256610}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -5375458086518796014, guid: ed61d84abdbd52246ac68336f36e281b, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &8496200271560450372
 GameObject:
   m_ObjectHideFlags: 0

@@ -39,8 +39,7 @@ public class playerAnimationManager : MonoBehaviour
 
         bool isGrounded = movementHandler.groundCheck.isGrounded;
         animator.SetBool("isGrounded", isGrounded);
-        Debug.Log(isGrounded);
-        
+        //Debug.Log(isGrounded);
 
         int currentPhase = attackManager.attackPhase;
         if (currentPhase != lastAttackPhase)
