@@ -29555,7 +29555,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5892003774519272425, guid: 0dc42ab21d93c5647a22afba757e0061, type: 3}
       propertyPath: maxBasicEnemies
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5892003774519272425, guid: 0dc42ab21d93c5647a22afba757e0061, type: 3}
       propertyPath: maxRangedEnemies
@@ -29563,7 +29563,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5892003774519272425, guid: 0dc42ab21d93c5647a22afba757e0061, type: 3}
       propertyPath: rangedEnemiesToSpawn
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6021900794231354518, guid: 0dc42ab21d93c5647a22afba757e0061, type: 3}
       propertyPath: m_Enabled
