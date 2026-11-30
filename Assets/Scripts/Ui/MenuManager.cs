@@ -86,6 +86,7 @@ public class MenuManager : MonoBehaviour
             {
                 menus.Pop().enabled = false;
                 menus.Peek().enabled = true;
+                return;
             }
             if (menus.Count == 1 && pauseManager.isPaused)
             {
