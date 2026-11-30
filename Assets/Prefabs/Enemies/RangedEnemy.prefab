@@ -520,11 +520,11 @@ MonoBehaviour:
   maxCooldown: 0.5
   attackDuration: 0.4
   shotDelay: 0.5
-  retreatDistance: 3.5
+  retreatDistance: 3
   preferredMinDistance: 5
   preferredMaxDistance: 8
-  minAttackInterval: 1.1
-  maxAttackInterval: 2.2
+  minAttackInterval: 2
+  maxAttackInterval: 3
 --- !u!82 &9189286040183888965
 AudioSource:
   m_ObjectHideFlags: 0

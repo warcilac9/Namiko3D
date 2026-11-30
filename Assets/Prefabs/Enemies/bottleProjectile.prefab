@@ -53,6 +53,7 @@ MonoBehaviour:
   arcHeight: 2
   timeToDissapear: 2.16
   audioSource: {fileID: 8362477054961177780}
+  colliderBottle: {fileID: 8829625296471719933}
   sprite: {fileID: 8788738077386273007}
 --- !u!135 &8829625296471719933
 SphereCollider:

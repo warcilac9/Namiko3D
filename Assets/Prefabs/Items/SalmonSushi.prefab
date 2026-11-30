@@ -120,7 +120,7 @@ Rigidbody:
   m_IsKinematic: 1
   m_Interpolate: 0
   m_Constraints: 0
-  m_CollisionDetection: 0
+  m_CollisionDetection: 2
 --- !u!65 &1575144511683272095
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -140,8 +140,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.4924645, z: 2.2911258}
+  m_Center: {x: 0, y: 0.24623227, z: 0.17746544}
 --- !u!114 &6229562693532064085
 MonoBehaviour:
   m_ObjectHideFlags: 0

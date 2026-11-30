@@ -13,6 +13,9 @@ public class RangedProjectile : MonoBehaviour
     [SerializeField]
     private AudioSource audioSource;
 
+    [SerializeField]
+    private Collider colliderBottle;
+
     private Vector3 startPosition;
     private Vector3 targetPosition;
     private float duration;
@@ -59,6 +62,7 @@ public class RangedProjectile : MonoBehaviour
     {
         isFlying = false;
         sprite.enabled = false;
+        colliderBottle.enabled = false;
         audioSource.Play();
         yield return new WaitForSeconds(timeToDissapear);
         sprite.enabled = true;
