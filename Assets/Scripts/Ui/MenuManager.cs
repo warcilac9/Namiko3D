@@ -16,6 +16,7 @@ public class MenuManager : MonoBehaviour
         inputHandler.pauseGame += ActivateMenu;
         inputHandler.unPauseGame += ActivateMenu;
         inputHandlerBtn.openMenu += ChangeMenu;
+        inputHandlerBtn.resumeGame += ActivateMenu;
     }
 
     void OnDisable()
@@ -23,6 +24,7 @@ public class MenuManager : MonoBehaviour
         inputHandler.pauseGame -= ActivateMenu;
         inputHandler.unPauseGame -= ActivateMenu;
         inputHandlerBtn.openMenu -= ChangeMenu;
+        inputHandlerBtn.resumeGame -= ActivateMenu;
     }
 
     void Start()

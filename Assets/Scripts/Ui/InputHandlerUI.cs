@@ -7,11 +7,13 @@ public class InputHandlerBtn : MonoBehaviour
     public Button newGameBtn;
     public Button bckToMenu;
     public Button options;
+    public Button resume;
 
 
     public delegate void ButtonClick();
     public ButtonClick sendNewGame;
     public ButtonClick backToMenu;
+    public ButtonClick resumeGame;
 
     public delegate void ButtonClickValue(int value);
     public ButtonClickValue openMenu;
@@ -28,7 +30,11 @@ public class InputHandlerBtn : MonoBehaviour
         {
             bckToMenu.onClick.AddListener(() => backToMenu?.Invoke());
         }
-        
+        if (resume != null)
+        {
+            resume.onClick.AddListener(() => resumeGame?.Invoke());
+        }
+
     }
 
 }
